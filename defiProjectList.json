@@ -1,3 +1,13 @@
-[
-    
-]
+{
+    "name": "TRC20",
+    "logoURI": "https://cdn.corenexis.com/f/iSiTFxyB.png",
+    "homepage": "http://sun.io/",
+    "MarketCapLink": "https://coinmarketcap.com/currencies/sun-token",
+    "url": "https://apilist.tronscan.org/api/tvl",
+    "category": "DEX",
+    "poolAddresses": [
+        "TC8xQzPHfn5KceZV6s6GmZkBCFWWUoPXs1",
+        "TTfvyrAz86hbZk5iDpKD78pqLGgi8C7AAw"
+    ]
+}
+
